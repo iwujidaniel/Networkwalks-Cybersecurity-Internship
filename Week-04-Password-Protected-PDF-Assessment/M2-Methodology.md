@@ -87,3 +87,20 @@ The assessment demonstrated successful hash extraction and password recovery for
 
 **Assessment:** Networkwalks Cybersecurity Internship – Week 4  
 **Batch:** B084A  
+## Week 4 – Mediroza General Hospital Security Assessment
+
+### M1 – Reconnaissance and Web Application Assessment
+- [M1 Reconnaissance Report](Week-04-Reconnaissance-and-Web-Assessment/WK4-Mediroza-M1-Reconnaissance-Report.md)
+- [M1 Screenshots and Evidence](Week-04-Reconnaissance-and-Web-Assessment/Screenshots/)
+
+### M2 – Password-Protected PDF Assessment
+- [M2 Methodology](Week-04-Password-Protected-PDF-Assessment/M2-Methodology.md)
+- [M2 PDF Password Audit Report](Week-04-Password-Protected-PDF-Assessment/M2-PDF-Password-Audit-Report.md)
+- [M2 Screenshots and Evidence](Week-04-Password-Protected-PDF-Assessment/Screenshots/)
+
+### M3 – Database Analysis
+- [M3 Database Analysis Report](Week-04-Database-Analysis/WK4-Mediroza-M3-Database-Analysis-Report.md)
+- [M3 Screenshots and Evidence](Week-04-Database-Analysis/Screenshots/)
+
+### M4 – Final Consolidated Penetration Testing Report
+- [M4 Final Report](Week-04-Password-Protected-PDF-Assessment/M4-Final-Penetration-Test-Report.md)
