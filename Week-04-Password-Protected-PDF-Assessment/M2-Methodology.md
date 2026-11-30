@@ -36,6 +36,32 @@ Successfully recovered the passwords for Report 1 and Report 2. Opened the docum
 ### Step 5: Third PDF Assessment
 Extracted the hash for Report 3 and attempted password recovery using the available wordlists and John the Ripper. The password was not recovered during the assessment.
 
+## M2 – Password-Protected PDF Assessment
+
+Assessed three password-protected training PDF documents as part of the Week 4 security assessment.
+
+### Activities Completed
+- Extracted PDF password hashes using the Networkwalks Hash Calculator.
+- Conducted wordlist-based password auditing using the Networkwalks Password Cracker.
+- Successfully recovered passwords for Reports 1 and 2.
+- Reviewed and redacted the contents of the two recovered PDFs.
+- Extracted the hash for Report 3 and attempted recovery, but the password was not recovered with the available wordlists.
+
+### Results
+- PDFs assessed: 3
+- Hashes extracted: 3
+- Passwords recovered: 2
+- Passwords not recovered: 1
+
+### Documentation and Evidence
+- [M2 Methodology](Week-04-Password-Protected-PDF-Assessment/M2-Methodology.md)
+- [M2 PDF Password Audit Report](Week-04-Password-Protected-PDF-Assessment/M2-PDF-Password-Audit-Report.md)
+- [Redacted PDF Evidence and Screenshots](Week-04-Password-Protected-PDF-Assessment/)
+
+### Key Learning
+The exercise demonstrated how weak PDF passwords can be exposed through offline wordlist-based attacks and highlighted the importance of strong, unique passwords and secure document handling.
+
+
 ## 5. Results
 
 | Document | Hash Extraction | Password Recovery |
