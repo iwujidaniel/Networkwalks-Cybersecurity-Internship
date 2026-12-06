@@ -34,6 +34,9 @@ Welcome to my cybersecurity internship repository. This repository documents my 
 - Windows
 - Virtual Networking
 - Cybersecurity Testing Environments
+- Networkwalks Hash Calculator
+- Networkwalks passord cracker
+- john the ripper
 
 ## Repository Structure
 
