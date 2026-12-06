@@ -45,9 +45,9 @@ Networkwalks-Cybersecurity-Internship/
 │
 ├── README.md
 ├── Week-01-Lab-Environment-Setup/
-├── Week-02/
-├── Week-03/
-└── Week-04/
+├── Week-02-Footprinting-and-Network-Scanning
+├── Week-03-Password-Cracking
+└── Week-04-Password-Protected-PDF-Assessment
 ```
 
 ## Learning and Documentation
