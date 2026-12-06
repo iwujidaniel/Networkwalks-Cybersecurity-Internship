@@ -24,7 +24,7 @@ Welcome to my cybersecurity internship repository. This repository documents my 
 | Week 1 | Practical Lab Environment Setup | Completed |
 | Week 2 | Footprinting and Network scanning | Completed |
 | Week 3 | Password Cracking | Completed |
-| Week 4 | To be updated | Completed |
+| Week 4 | Password-Protected-PDF-Assessment | Completed |
 
 ## Tools and Technologies
 
